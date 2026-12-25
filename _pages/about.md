@@ -24,16 +24,17 @@ Hi! I am Weikang, I am currently a Ph.D. candidate at Chongqing University of Po
 </section>
 
 <ul class="news-list news-list--featured">
+  <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2026-12</span><span>Our paper <em>ALTER: Adaptive Latent Transport beyond Explicit Relations for Information Diffusion Prediction</em> was accepted to AAAI 2027.</span></li>
   <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2026-10</span><span>Our paper <a href="https://doi.org/10.1109/TBDATA.2026.3702367">Dissecting the Rumor Landscape: A Framework for Modeling Topic Evolution Games and Information Resonance</a> appeared in IEEE Transactions on Big Data, 12(5), 1657-1672.</span></li>
   <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2026</span><span>Our paper <a href="https://doi.org/10.1016/j.inffus.2026.104816">Competition-aware information fusion for cascade popularity prediction</a> is available online in Information Fusion and assigned to volume 139, article 104816 (March 2027).</span></li>
   <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2026-05-07</span><span>Our paper <a href="https://doi.org/10.1109/ICASSP55912.2026.11463792">Disentangling Contextual and Background Signals for Social Diffusion Prediction</a> was presented orally at ICASSP 2026.</span></li>
   <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2026-04</span><span>Our paper <a href="https://doi.org/10.1109/TCSS.2025.3611999">Disentangling Temporal Evolution in Frequency Domain for Sequential Recommendation</a> appeared in IEEE Transactions on Computational Social Systems, 13(2), 1496-1512.</span></li>
-  <li><span class="news-icon news-icon--award"><i class="fas fa-trophy" aria-hidden="true"></i></span><span class="news-date">2026-02-01</span><span>Received Outstanding Program Committee Award from AAAI 2026 (Top 0.16% among 26,421 PC members).</span></li>
 </ul>
 
 <details class="news-more">
   <summary>Older News</summary>
   <ul class="news-list news-list--older">
+  <li><span class="news-icon news-icon--award"><i class="fas fa-trophy" aria-hidden="true"></i></span><span class="news-date">2026-02-01</span><span>Received Outstanding Program Committee Award from AAAI 2026 (Top 0.16% among 26,421 PC members).</span></li>
   <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2025-11-01</span><span>Our paper Directing Uncertainty-Aware Information Flow for Robust Diffusion Prediction was accepted to AAAI 2026 as an oral presentation.</span></li>
   <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2025-10-01</span><span>One paper was accepted to Information Fusion.</span></li>
   <li><span class="news-icon news-icon--paper"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span class="news-date">2025-09-01</span><span>One paper was accepted to IEEE Transactions on Computational Social Systems.</span></li>
@@ -57,6 +58,11 @@ Hi! I am Weikang, I am currently a Ph.D. candidate at Chongqing University of Po
   <div class="publication-subsection publication-subsection--conference">
     <h4>Conference Papers</h4>
     <ol class="publication-list">
+      <li>
+        <p><strong>ALTER: Adaptive Latent Transport beyond Explicit Relations for Information Diffusion Prediction <span class="pub-badge pub-badge--ccf-a">CCF A</span></strong></p>
+        <p><strong>Weikang He</strong>, Yunpeng Xiao, Xuemei Mou, Mengyang Huang, Wanjing Zhao, and Qian Li.</p>
+        <p><em>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2027)</em>, 2027. (Poster)</p>
+      </li>
       <li>
         <p><strong>Directing Uncertainty-Aware Information Flow for Robust Diffusion Prediction <span class="pub-badge pub-badge--ccf-a">CCF A</span> <span class="pub-badge pub-badge--oral">Oral</span></strong></p>
         <p><strong>Weikang He</strong>, Yunpeng Xiao, Mengyang Huang, Xuemei Mou, Rong Wang, and Qian Li.</p>
